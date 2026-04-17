@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent sticky navbar from hiding section titles */
+section {
+  scroll-margin-top: 80px;
+}
